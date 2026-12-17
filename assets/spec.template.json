@@ -1,0 +1,12 @@
+{
+  "version": "draft-1",
+  "sources": [],
+  "rules": [],
+  "scenarios": [],
+  "cases": [],
+  "questions": [],
+  "approval": {
+    "business": {"status": "pending", "source": "", "version": "", "ruleIds": [], "caseIds": []},
+    "acceptance": {"status": "pending", "source": "", "version": "", "ruleIds": [], "caseIds": []}
+  }
+}
